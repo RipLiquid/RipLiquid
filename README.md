@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “Social media companies are using machine-learning techniques to make users addicted to their platforms. These systems are designed to be addictive, feeding people more and more extreme content, making them alternately angry and sad.”  
-> — [Tim Berners-Lee](https://en.wikiquote.org/w/index.php?title=Tim_Berners-Lee&oldid=4009926)
+> “How do we convince people that in programming simplicity and clarity —in short: what mathematicians call "elegance"— are not a dispensable luxury, but a crucial matter that decides between success and failure?”  
+> — [Edsger W. Dijkstra](https://en.wikiquote.org/w/index.php?title=Edsger_W._Dijkstra&oldid=3779393)
 <!-- DAILY-QUOTE:END -->
