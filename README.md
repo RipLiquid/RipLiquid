@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “How do we convince people that in programming simplicity and clarity —in short: what mathematicians call "elegance"— are not a dispensable luxury, but a crucial matter that decides between success and failure?”  
-> — [Edsger W. Dijkstra](https://en.wikiquote.org/w/index.php?title=Edsger_W._Dijkstra&oldid=3779393)
+> “If one finds a difficulty in a calculation which is otherwise quite convincing, one should not push the difficulty away; one should rather try to make it the centre of the whole thing.”  
+> — [Werner Heisenberg](https://en.wikiquote.org/w/index.php?title=Werner_Heisenberg&oldid=3915343)
 <!-- DAILY-QUOTE:END -->
