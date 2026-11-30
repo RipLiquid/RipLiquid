@@ -3,7 +3,7 @@
 `$ cd /uwaterloo`
 
 `$ status`  
-Mostly debugging. Occasionally building something that works.
+Building games, data projects, and cloud tools at Waterloo.
 
 `$ ls interests/`  
 `games/  data/  cloud/ rblx-studio/`
