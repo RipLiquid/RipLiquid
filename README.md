@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “If one finds a difficulty in a calculation which is otherwise quite convincing, one should not push the difficulty away; one should rather try to make it the centre of the whole thing.”  
-> — [Werner Heisenberg](https://en.wikiquote.org/w/index.php?title=Werner_Heisenberg&oldid=3915343)
+> “The great extension of our experience in recent years has brought light to the insufficiency of our simple mechanical conceptions and, as a consequence, has shaken the foundation on which the customary interpretation of observation was based.”  
+> — [Niels Bohr](https://en.wikiquote.org/w/index.php?title=Niels_Bohr&oldid=3976077)
 <!-- DAILY-QUOTE:END -->
