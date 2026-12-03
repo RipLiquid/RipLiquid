@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “The great extension of our experience in recent years has brought light to the insufficiency of our simple mechanical conceptions and, as a consequence, has shaken the foundation on which the customary interpretation of observation was based.”  
-> — [Niels Bohr](https://en.wikiquote.org/w/index.php?title=Niels_Bohr&oldid=3976077)
+> “I was taught at school never to start a sentence without knowing the end of it.”  
+> — [Paul Dirac](https://en.wikiquote.org/w/index.php?title=Paul_Dirac&oldid=3647985)
 <!-- DAILY-QUOTE:END -->
