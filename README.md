@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “I was taught at school never to start a sentence without knowing the end of it.”  
-> — [Paul Dirac](https://en.wikiquote.org/w/index.php?title=Paul_Dirac&oldid=3647985)
+> “Less depends upon the choice of words than upon this, that their introduction shall be justified by pregnant theorems.”  
+> — [Carl Friedrich Gauss](https://en.wikiquote.org/w/index.php?title=Carl_Friedrich_Gauss&oldid=3706823)
 <!-- DAILY-QUOTE:END -->
