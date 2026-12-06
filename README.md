@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “Whether you can observe a thing or not depends on the theory which you use. It is the theory which decides what can be observed.”  
-> — [Albert Einstein](https://en.wikiquote.org/w/index.php?title=Albert_Einstein&oldid=4042245#1920s)
+> “What magical trick makes us intelligent? The trick is that there is no trick. The power of intelligence stems from our vast diversity, not from any single, perfect principle.”  
+> — [Marvin Minsky](https://en.wikiquote.org/w/index.php?title=Marvin_Minsky&oldid=3595240)
 <!-- DAILY-QUOTE:END -->
