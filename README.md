@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “What magical trick makes us intelligent? The trick is that there is no trick. The power of intelligence stems from our vast diversity, not from any single, perfect principle.”  
-> — [Marvin Minsky](https://en.wikiquote.org/w/index.php?title=Marvin_Minsky&oldid=3595240)
+> “By understanding a machine-oriented language, the programmer will tend to use a much more efficient method; it is much closer to reality.”  
+> — [Donald Knuth](https://en.wikiquote.org/w/index.php?title=Donald_Knuth&oldid=3784092)
 <!-- DAILY-QUOTE:END -->
