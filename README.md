@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “By understanding a machine-oriented language, the programmer will tend to use a much more efficient method; it is much closer to reality.”  
-> — [Donald Knuth](https://en.wikiquote.org/w/index.php?title=Donald_Knuth&oldid=3784092)
+> “I think Leopard is a much better system \[than Windows Vista\] … but OS X in some ways is actually worse than Windows to program for. Their file system is complete and utter crap, which is scary.”  
+> — [Linus Torvalds](https://en.wikiquote.org/w/index.php?title=Linus_Torvalds&oldid=4042428)
 <!-- DAILY-QUOTE:END -->
