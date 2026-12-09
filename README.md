@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “I think Leopard is a much better system \[than Windows Vista\] … but OS X in some ways is actually worse than Windows to program for. Their file system is complete and utter crap, which is scary.”  
-> — [Linus Torvalds](https://en.wikiquote.org/w/index.php?title=Linus_Torvalds&oldid=4042428)
+> “At the end of about a week, I called back and said, "I need something to compare this to. Could I please have a microsecond?"”  
+> — [Grace Hopper](https://en.wikiquote.org/w/index.php?title=Grace_Hopper&oldid=3906974)
 <!-- DAILY-QUOTE:END -->
