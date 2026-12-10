@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “At the end of about a week, I called back and said, "I need something to compare this to. Could I please have a microsecond?"”  
-> — [Grace Hopper](https://en.wikiquote.org/w/index.php?title=Grace_Hopper&oldid=3906974)
+> “Simplicity does not precede complexity, but follows it.”  
+> — [Alan Perlis](https://www.cs.yale.edu/homes/perlis-alan/quotes.html)
 <!-- DAILY-QUOTE:END -->
