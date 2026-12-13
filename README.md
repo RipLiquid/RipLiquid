@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “Well, since paradoxes are at hand, let us see how it might be demonstrated that in a finite continuous extension it is not impossible for infinitely many voids to be found.”  
-> — [Galileo Galilei](https://en.wikiquote.org/w/index.php?title=Galileo_Galilei&oldid=3935299)
+> “The search for patterns without critical analysis, and rigid skepticism without a search for patterns, are the antipodes of incomplete science. The effective pursuit of knowledge requires both functions.”  
+> — [Carl Sagan](https://en.wikiquote.org/w/index.php?title=Carl_Sagan&oldid=3901829#The_Dragons_of_Eden_%281977%29)
 <!-- DAILY-QUOTE:END -->
