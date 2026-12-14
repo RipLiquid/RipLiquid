@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “The search for patterns without critical analysis, and rigid skepticism without a search for patterns, are the antipodes of incomplete science. The effective pursuit of knowledge requires both functions.”  
-> — [Carl Sagan](https://en.wikiquote.org/w/index.php?title=Carl_Sagan&oldid=3901829#The_Dragons_of_Eden_%281977%29)
+> “The sphere of the attractive virtue which is in the moon extends as far as the earth, and entices up the waters; but as the moon flies rapidly across the zenith, and the waters cannot follow so quickly, a flow of the ocean is occasioned in the torrid zone towards the westward.”  
+> — [Johannes Kepler](https://en.wikiquote.org/w/index.php?title=Johannes_Kepler&oldid=4017757)
 <!-- DAILY-QUOTE:END -->
