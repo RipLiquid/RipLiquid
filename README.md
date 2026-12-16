@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “Life is not easy for any of us. But what of that? We must have perseverance and above all confidence in ourselves. We must believe that we are gifted for something, and that this thing, at whatever cost, must be attained.”  
-> — [Marie Curie](https://en.wikiquote.org/w/index.php?title=Marie_Curie&oldid=4015146#Quotes)
+> “I regard consciousness as fundamental. I regard matter as derivative from consciousness. We cannot get behind consciousness. Everything that we talk about, everything that we regard as existing, postulates consciousness.”  
+> — [Max Planck](https://en.wikiquote.org/w/index.php?title=Max_Planck&oldid=3994647)
 <!-- DAILY-QUOTE:END -->
