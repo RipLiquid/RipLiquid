@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “I regard consciousness as fundamental. I regard matter as derivative from consciousness. We cannot get behind consciousness. Everything that we talk about, everything that we regard as existing, postulates consciousness.”  
-> — [Max Planck](https://en.wikiquote.org/w/index.php?title=Max_Planck&oldid=3994647)
+> “Bullialdus wrote that all force respecting the Sun as its center & depending on matter must be reciprocally in a duplicate ratio of the distance from the center.”  
+> — [Isaac Newton](https://en.wikiquote.org/w/index.php?title=Isaac_Newton&oldid=4034008#Quotes)
 <!-- DAILY-QUOTE:END -->
