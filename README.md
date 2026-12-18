@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “Bullialdus wrote that all force respecting the Sun as its center & depending on matter must be reciprocally in a duplicate ratio of the distance from the center.”  
-> — [Isaac Newton](https://en.wikiquote.org/w/index.php?title=Isaac_Newton&oldid=4034008#Quotes)
+> “To deduce the laws of the symbols of Logic from a consideration of those operations of the mind which are implied in the strict use of language as an instrument of reasoning.”  
+> — [George Boole](https://en.wikiquote.org/w/index.php?title=George_Boole&oldid=4029322)
 <!-- DAILY-QUOTE:END -->
