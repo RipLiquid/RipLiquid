@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “To deduce the laws of the symbols of Logic from a consideration of those operations of the mind which are implied in the strict use of language as an instrument of reasoning.”  
-> — [George Boole](https://en.wikiquote.org/w/index.php?title=George_Boole&oldid=4029322)
+> “I discovered, though unconsciously and insensibly, that the pleasure of observing and reasoning was a much higher one than that of skill and sport. The primeval instincts of the barbarian slowly yielded to the acquired tastes of the civilized man.”  
+> — [Charles Darwin](https://en.wikiquote.org/w/index.php?title=Charles_Darwin&oldid=3990013)
 <!-- DAILY-QUOTE:END -->
