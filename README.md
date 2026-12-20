@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “I discovered, though unconsciously and insensibly, that the pleasure of observing and reasoning was a much higher one than that of skill and sport. The primeval instincts of the barbarian slowly yielded to the acquired tastes of the civilized man.”  
-> — [Charles Darwin](https://en.wikiquote.org/w/index.php?title=Charles_Darwin&oldid=3990013)
+> “I have harnessed the cosmic rays and caused them to operate a motive device.”  
+> — [Nikola Tesla](https://en.wikiquote.org/w/index.php?title=Nikola_Tesla&oldid=3963242#Quotes)
 <!-- DAILY-QUOTE:END -->
