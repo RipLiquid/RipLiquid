@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “I have harnessed the cosmic rays and caused them to operate a motive device.”  
-> — [Nikola Tesla](https://en.wikiquote.org/w/index.php?title=Nikola_Tesla&oldid=3963242#Quotes)
+> “No self is of itself alone. It has a long chain of intellectual ancestors. The "I" is chained to ancestry by many factors … This is not mere allegory, but an eternal memory.”  
+> — [Erwin Schrödinger](https://en.wikiquote.org/w/index.php?title=Erwin_Schr%C3%B6dinger&oldid=4028270)
 <!-- DAILY-QUOTE:END -->
