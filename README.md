@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “No self is of itself alone. It has a long chain of intellectual ancestors. The "I" is chained to ancestry by many factors … This is not mere allegory, but an eternal memory.”  
-> — [Erwin Schrödinger](https://en.wikiquote.org/w/index.php?title=Erwin_Schr%C3%B6dinger&oldid=4028270)
+> “It's tempting to dismiss the notion of highly intelligent machines as mere science fiction, but this would be a mistake, and potentially our worst mistake ever.”  
+> — [Stephen Hawking](https://en.wikiquote.org/w/index.php?title=Stephen_Hawking&oldid=3935287#Brief_Answers_to_the_Big_Questions_%282018%29)
 <!-- DAILY-QUOTE:END -->
