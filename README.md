@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “It's tempting to dismiss the notion of highly intelligent machines as mere science fiction, but this would be a mistake, and potentially our worst mistake ever.”  
-> — [Stephen Hawking](https://en.wikiquote.org/w/index.php?title=Stephen_Hawking&oldid=3935287#Brief_Answers_to_the_Big_Questions_%282018%29)
+> “As when on some secluded branch in forest far and wide sits perched an owl, who, full of self-conceit and self-created wisdom, explains, comments, condemns, ordains and order things not understood, yet full of importance still holds forth to stocks and stones around — so sits and scribbles Mike.”  
+> — [Michael Faraday](https://en.wikiquote.org/w/index.php?title=Michael_Faraday&oldid=3685364#Quotes)
 <!-- DAILY-QUOTE:END -->
