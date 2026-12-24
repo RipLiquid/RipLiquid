@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “As when on some secluded branch in forest far and wide sits perched an owl, who, full of self-conceit and self-created wisdom, explains, comments, condemns, ordains and order things not understood, yet full of importance still holds forth to stocks and stones around — so sits and scribbles Mike.”  
-> — [Michael Faraday](https://en.wikiquote.org/w/index.php?title=Michael_Faraday&oldid=3685364#Quotes)
+> “Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and thousands of slaves.”  
+> — [Alan Kay](https://en.wikiquote.org/w/index.php?title=Alan_Kay&oldid=3874047)
 <!-- DAILY-QUOTE:END -->
