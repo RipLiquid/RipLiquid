@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “Most software today is very much like an Egyptian pyramid with millions of bricks piled on top of each other, with no structural integrity, but just done by brute force and thousands of slaves.”  
-> — [Alan Kay](https://en.wikiquote.org/w/index.php?title=Alan_Kay&oldid=3874047)
+> “Arithmetic must be discovered in just the same sense in which Columbus discovered the West Indies, and we no more create numbers than he created the Indians.”  
+> — [Bertrand Russell](https://en.wikiquote.org/w/index.php?title=Bertrand_Russell&oldid=4039750)
 <!-- DAILY-QUOTE:END -->
