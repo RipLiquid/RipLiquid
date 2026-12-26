@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “Arithmetic must be discovered in just the same sense in which Columbus discovered the West Indies, and we no more create numbers than he created the Indians.”  
-> — [Bertrand Russell](https://en.wikiquote.org/w/index.php?title=Bertrand_Russell&oldid=4039750)
+> “For progress there is no cure.... The only safety possible is relative, and it lies in an intelligent exercise of day-to-day judgement.”  
+> — [John von Neumann](https://en.wikiquote.org/w/index.php?title=John_von_Neumann&oldid=4012406)
 <!-- DAILY-QUOTE:END -->
