@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “For progress there is no cure.... The only safety possible is relative, and it lies in an intelligent exercise of day-to-day judgement.”  
-> — [John von Neumann](https://en.wikiquote.org/w/index.php?title=John_von_Neumann&oldid=4012406)
+> “It is of great advantage to the student of any subject to read the original memoirs on that subject, for science is always most completely assimilated when it is in the nascent state...”  
+> — [James Clerk Maxwell](https://en.wikiquote.org/w/index.php?title=James_Clerk_Maxwell&oldid=3952435)
 <!-- DAILY-QUOTE:END -->
