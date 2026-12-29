@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “The Exclusion Principle is laid down purely for the benefit of the electrons themselves, who might be corrupted (and become dragons or demons) if allowed to associate too freely.”  
-> — [Alan Turing](https://en.wikiquote.org/w/index.php?title=Alan_Turing&oldid=3351158#Quotes)
+> “The web setting out as something which was universal, something which anybody could use, I felt was very important. It's no good having something which will run on any platform if, in fact, there is a proprietary hold on it.”  
+> — [Tim Berners-Lee](https://en.wikiquote.org/w/index.php?title=Tim_Berners-Lee&oldid=4009926)
 <!-- DAILY-QUOTE:END -->
