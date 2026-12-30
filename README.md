@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “The web setting out as something which was universal, something which anybody could use, I felt was very important. It's no good having something which will run on any platform if, in fact, there is a proprietary hold on it.”  
-> — [Tim Berners-Lee](https://en.wikiquote.org/w/index.php?title=Tim_Berners-Lee&oldid=4009926)
+> “LISP has been jokingly described as "the most intelligent way to misuse a computer". I think that description a great compliment because it transmits the full flavor of liberation: it has assisted a number of our most gifted fellow humans in thinking previously impossible thoughts.”  
+> — [Edsger W. Dijkstra](https://en.wikiquote.org/w/index.php?title=Edsger_W._Dijkstra&oldid=3779393)
 <!-- DAILY-QUOTE:END -->
