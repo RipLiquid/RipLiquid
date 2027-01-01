@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “After a great war, history is written by the victors and legends develop which glorify them.”  
-> — [Werner Heisenberg](https://en.wikiquote.org/w/index.php?title=Werner_Heisenberg&oldid=3915343)
+> “Every sentence I utter must be understood not as an affirmation, but as a question.”  
+> — [Niels Bohr](https://en.wikiquote.org/w/index.php?title=Niels_Bohr&oldid=3976077)
 <!-- DAILY-QUOTE:END -->
