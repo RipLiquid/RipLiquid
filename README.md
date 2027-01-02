@@ -13,6 +13,6 @@ Mostly debugging. Occasionally building something that works.
 `$ quote --daily`
 
 <!-- DAILY-QUOTE:START -->
-> “Every sentence I utter must be understood not as an affirmation, but as a question.”  
-> — [Niels Bohr](https://en.wikiquote.org/w/index.php?title=Niels_Bohr&oldid=3976077)
+> “The interpretation of quantum mechanics has been dealt with by many authors, and I do not want to discuss it here. I want to deal with more fundamental things.”  
+> — [Paul Dirac](https://en.wikiquote.org/w/index.php?title=Paul_Dirac&oldid=3647985)
 <!-- DAILY-QUOTE:END -->
